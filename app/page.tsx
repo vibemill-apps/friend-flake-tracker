@@ -43,7 +43,7 @@ export default function Page() {
   );
 
   return (
-    <main className="bg-stone-50 min-h-screen py-16 px-4 sm:px-6 lg:px-8">
+    <main className="bg-stone-51 min-h-screen py-16 px-4 sm:px-6 lg:px-8">
       <div className="max-w-4xl mx-auto">
         <Hero
           headline="The Bot That Knows Who’s Really Coming"
